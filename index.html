@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hawk Paper Company — thoughtful systems for life's most overwhelming moments." />
+  <title>Hawk Paper Company | Coming Soon</title>
+  <style>
+    :root {
+      --sage: #76846f;
+      --sage-dark: #4f5d4b;
+      --cream: #f7f4ed;
+      --ink: #2f352f;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { min-height: 100%; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top, rgba(118,132,111,0.10), transparent 42%),
+        var(--cream);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      display: grid;
+      place-items: center;
+      padding: 28px;
+    }
+
+    main {
+      width: min(760px, 100%);
+      text-align: center;
+      padding: 58px 34px 48px;
+      border: 1px solid rgba(118,132,111,0.28);
+      background: rgba(255,255,255,0.60);
+      box-shadow: 0 18px 60px rgba(47,53,47,0.08);
+    }
+
+    .logo {
+      display: block;
+      width: min(300px, 78vw);
+      height: auto;
+      margin: 0 auto 24px;
+      mix-blend-mode: multiply;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--sage-dark);
+      font-size: clamp(2.15rem, 6vw, 4rem);
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    .tagline {
+      margin: 18px auto 32px;
+      max-width: 620px;
+      font-size: clamp(1.05rem, 2.5vw, 1.35rem);
+      line-height: 1.55;
+      font-style: italic;
+    }
+
+    .rule {
+      width: 84px;
+      height: 1px;
+      background: var(--sage);
+      margin: 0 auto 32px;
+    }
+
+    .message {
+      max-width: 620px;
+      margin: 0 auto;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1rem;
+      line-height: 1.8;
+      color: #4a514a;
+    }
+
+    .coming {
+      display: inline-block;
+      margin-top: 34px;
+      padding: 12px 22px;
+      border: 1px solid var(--sage);
+      color: var(--sage-dark);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .note {
+      margin-top: 22px;
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--sage-dark);
+    }
+
+    footer {
+      margin-top: 46px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.78rem;
+      color: #737a72;
+    }
+
+    @media (max-width: 520px) {
+      main { padding: 42px 22px; }
+      .message { font-size: 0.95rem; }
+      .logo { width: min(260px, 84vw); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="hawk-logo.png" alt="Hawk Paper Company logo" />
+
+    <h1>Hawk Paper Company</h1>
+
+    <p class="tagline">
+      Thoughtful systems for life's most overwhelming moments.
+    </p>
+
+    <div class="rule"></div>
+
+    <p class="message">
+      We're not here to make paper. We're here to make life's overwhelming moments
+      easier to navigate. Through thoughtfully designed systems, we help families feel
+      prepared, confident, and at peace—so they can spend less time searching and more
+      time living.
+    </p>
+
+    <div class="coming">Coming Soon</div>
+
+    <p class="note">Something meaningful is taking shape.</p>
+
+    <footer>© 2026 Hawk Paper Company</footer>
+  </main>
+</body>
+</html>
